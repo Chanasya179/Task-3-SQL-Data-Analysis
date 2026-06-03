@@ -1,16 +1,16 @@
-##Task 3: SQL for Data Analysis
+# Task 3: SQL for Data Analysis
 
-##Objective
+## Objective
 To use SQL queries to extract, manipulate, and analyze data from an Ecommerce database.
 
-##Tools Used
+## Tools Used
 MySQL Workbench
 SQL
 GitHub
 Database Used
 Ecommerce Database
 
-##SQL Concepts Implemented
+## SQL Concepts Implemented
 SELECT
 WHERE
 ORDER BY
@@ -23,9 +23,9 @@ Subqueries
 Views
 Indexes
 
-##Files Included
+## Files Included
 Task3_SQL_Data_Analysis.sql
 Output Screenshots
 
-##Outcome
+## Outcome
 Successfully performed SQL data analysis using various SQL operations such as filtering, sorting, grouping, joins, aggregate functions, subqueries, views, and indexing. This task improved understanding of structured data manipulation and database querying.
